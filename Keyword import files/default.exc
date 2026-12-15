@@ -3,8 +3,8 @@ description=Executor default keywords
 
 [W]
 keywords=imports
-command=https://executor.dk/imports$B$$BCONNECT$
-comment=List and optionally install from official imports (online)
+command=$IMPORTS$$B$$BCONNECT$
+comment=Browse official imports (internet required)
 hist=0
 
 [W]
@@ -304,8 +304,8 @@ param=$P$
 
 [W]
 keywords=skins
-command=https://executor.dk/skinsmenu$B$$BCONNECT$
-comment=Open skins menu (online)
+command=$SKINS$$B$$BCONNECT$
+comment=Open skins menu (internet required)
 hist=0
 
 [W]
